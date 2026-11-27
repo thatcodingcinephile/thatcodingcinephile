@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · thatcodingcinephile</sub></p>
 <h1>Rakshit Choubey</h1>
-<h2>Backend or systems engineer</h2>
+<h2>Backend Engineer</h2>
 <p>AI/ML Enthusiast | Full-Stack Developer | Python • Java • C#| Exploring AI and Machine Learning | Just A Cinephile Trying Logic Building</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
